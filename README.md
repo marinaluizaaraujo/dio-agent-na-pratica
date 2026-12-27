@@ -119,3 +119,5 @@ _Cole o print do seu plano de estudos._
 ### Como foi para você
 
 _Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+
+Achei muito interessante o jeito que ele funciona. Quando estou com dificuldade em resolver algo ele me mostra o caminho sem dar a resposta pronta. Isso ajuda bastante a revisar os conceitos e aprender de verdade.
