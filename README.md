@@ -113,6 +113,9 @@ Me ajuda a destravar sem dar a resposta pronta.."_
 
 _Cole o print do seu plano de estudos._
 
+<img width="953" height="723" alt="image" src="https://github.com/user-attachments/assets/658ed36d-5da4-48d5-a35a-716d92dd528a" />
+
+
 ### Como foi para você
 
 _Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
