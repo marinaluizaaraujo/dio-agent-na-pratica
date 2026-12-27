@@ -87,6 +87,12 @@ _Cole o print do DIO Agent se apresentando._
 
 _Cole o print da explicação._
 
+_Pergunta " Me explica qual a diferença de eu criar o meu proprio agente de IA e usar um já pronto?
+Meu nível: uso IA no dia a dia, mas nunca configurei um agente."_
+
+<img width="861" height="721" alt="image" src="https://github.com/user-attachments/assets/bed94664-56af-4c30-8334-32b6486455f3" />
+
+
 ### Praticar
 
 _Cole o print da dica que destravou você._
