@@ -97,6 +97,18 @@ Meu nível: uso IA no dia a dia, mas nunca configurei um agente."_
 
 _Cole o print da dica que destravou você._
 
+_Pergunta "Estou travado em um Desafio de Código da DIO. O desafio pede a soma de todos os números de 1 até N. Meu código imprime só o último número, não a soma:
+let n = parseInt(gets());
+let soma = 0;
+for (let i = 1; i <= n; i++) {
+  soma = i;
+}
+print(soma);
+Me ajuda a destravar sem dar a resposta pronta.."_
+
+<img width="931" height="596" alt="image" src="https://github.com/user-attachments/assets/090d1d57-f98c-4a06-955f-86fd6c3ce078" />
+
+
 ### Planejar
 
 _Cole o print do seu plano de estudos._
